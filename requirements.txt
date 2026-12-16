@@ -1,0 +1,7 @@
+streamlit>=1.45,<2
+faiss-cpu>=1.10,<2
+sentence-transformers>=4,<6
+transformers>=4.51,<5
+numpy>=1.26,<3
+pymupdf>=1.25,<2
+requests>=2.32,<3

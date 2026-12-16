@@ -1,0 +1,20 @@
+@"
+.venv/
+venv/
+__pycache__/
+*.pyc
+models/
+embeddings/
+vector_db/
+dataset/
+checkpoints/
+*.safetensors
+*.gguf
+*.npy
+*.pt
+*.pdf
+!Sample.pdf
+.env
+.streamlit/secrets.toml
+.vscode/
+"@ | Set-Content -Encoding ascii .gitignore
